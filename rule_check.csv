@@ -1,0 +1,16 @@
+Rule_Name,Matches_Checked,Correct,Wrong,Observation
+AI & ML Security,4,4,0,"Correctly detects ai, machine learning, deep learning, adversarial terms. Regex is broad but accurate."
+Network Security,3,3,0,"Correctly identifies ids, ddos, intrusion and network attacks. Stable rule."
+Cloud Security,1,1,0,Matches cloud security and cloud misconfiguration. Works but can expand test data.
+Blockchain & Web3 Security,2,2,0,Smart contract and blockchain terms detected correctly. Regex works well.
+Cryptography & Post-Quantum Security,4,4,0,"Encryption terms detected consistently (rsa, aes, ecc). PQC keywords match properly."
+Data Privacy & Protection,3,3,0,"Correctly identifies privacy, pii, data leakage. Stable and precise."
+Malware & Threat Detection,4,4,0,"Detects malware, botnet, ransomware accurately. Regex can include more malware families later."
+Web & Application Security,2,2,0,"Matches xss, sql injection, csrf correctly. Regex works as intended."
+IoT & IIoT Security,3,3,0,"Correctly identifies iot, 5g, smart devices. Regex is broad and effective."
+Endpoint & Device Security,2,2,0,"Matches secure boot, firmware attack. Stable rule."
+Threat Intelligence & Attack Modeling,2,2,0,"Correctly matches kill chain, mitre attack, cti. Good precision."
+Supply Chain Security,1,1,0,Dependency attack detected. Need more samples in dataset.
+Incident Response & Forensics,2,2,0,Finds digital forensics and incident response terms accurately.
+Mobile Security,1,1,0,Matches android malware. Limited by dataset coverage.
+Emerging Technologies,2,2,0,"Correctly identifies prompt injection, post-quantum, smart cities. Rule functions well."
